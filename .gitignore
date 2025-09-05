@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Datasets
+aclImdb_v1/
+aclImdb_v1_archive
+stack_overflow_16k/
+stack_overflow_16k_archive
+best_model.keras
